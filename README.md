@@ -16,7 +16,7 @@
 - Освоить новые технологии
 
 ### 📫 Как со мной связаться
-- Email: ваш.email@example.com
+- Email: pige.bg@yandex.ru
 - GitHub: [Yosemitte](https://github.com/yosemitte)
 
 ![Мое фото](https://via.placeholder.com/200x200/0088cc/ffffff?text=My+Photo)
